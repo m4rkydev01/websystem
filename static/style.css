@@ -1,0 +1,138 @@
+/* Sinisiguro na kasama ang padding at border sa lapad/taas para pantay ang alignment */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+/* Pinapagitna ang card sa mobile, tablet, at desktop */
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1.5rem;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    background-color: #e6e3ee; /* Maliwanag na outer background */
+    color: #09090b; /* Halos purong itim para matalas basahin kahit naarawan */
+}
+
+/* Container para sa greeting sa labas at form card sa loob */
+.login-card {
+    width: 100%;
+    max-width: 390px;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+/* Pinakamalaking hierarchy: greeting sa labas ng form box */
+.welcome-title {
+    margin: 0;
+    font-size: 2.35rem;
+    font-weight: 800;
+    line-height: 1.15;
+    letter-spacing: -0.02em;
+    text-align: center;
+    color: #09090b;
+}
+
+/* Form box sa loob ng card: may distinct na kulay para hindi kapareho ng outer background */
+.login-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    background-color: #dce6f9; /* Soft cool blue na malinaw na hiwalay sa #e6e3ee at #ffffff inputs */
+    padding: 2rem;
+    border-radius: 0.75rem;
+    border: 2px solid #475569; /* Malinaw na border sa labas man o loob */
+    box-shadow: 0 10px 24px rgba(9, 9, 11, 0.14);
+}
+
+/* Pangalawang hierarchy: heading sa loob ng form box */
+.form-title {
+    margin: 0 0 0.25rem;
+    font-size: 1.35rem;
+    font-weight: 700;
+    line-height: 1.25;
+    text-align: center;
+    color: #09090b;
+}
+
+/* Pantay na vertical spacing ng bawat field */
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+}
+
+/* Malinaw na label sa ibabaw ng bawat input */
+.form-group label {
+    font-size: 0.92rem;
+    font-weight: 700;
+    color: #09090b;
+}
+
+/* Puti ang input box (#ffffff) para malinaw na nakaangat sa #dce6f9 form */
+.form-group input {
+    width: 100%;
+    padding: 0.7rem 0.8rem;
+    font-size: 1rem;
+    font-family: inherit;
+    color: #09090b;
+    background-color: #ffffff;
+    border: 1.5px solid #334155;
+    border-radius: 8px;
+    outline: none;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.form-group input::placeholder {
+    color: #475569;
+}
+
+/* Malinaw na focus ring kapag naka-select ang field */
+.form-group input:focus,
+.form-group input:focus-visible {
+    border-color: #0724dc;
+    box-shadow: 0 0 0 3px rgba(7, 36, 220, 0.28);
+}
+
+/* Primary action button */
+.login-form .submit-button {
+    margin-top: 0.25rem;
+    width: 100%;
+    padding: 0.8rem 1.5rem;
+    font-size: 1rem;
+    font-weight: 700;
+    font-family: inherit;
+    color: #ffffff;
+    background-color: #0724dc;
+    border: 2px solid #0724dc;
+    border-radius: 0.45rem;
+    cursor: pointer;
+    transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.15s ease;
+}
+
+.login-form .submit-button:hover,
+.login-form .submit-button:focus-visible {
+    background-color: #05199c;
+    border-color: #05199c;
+}
+
+/* Secondary links sa ilalim ng button */
+.forgot-password {
+    text-align: center;
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: #09090b;
+    text-decoration: none;
+    margin-top: 0.2rem;
+}
+
+.forgot-password:hover,
+.forgot-password:focus-visible {
+    text-decoration: underline;
+    color: #0724dc;
+}

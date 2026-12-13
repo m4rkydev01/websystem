@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up | Website</title>
+    <!-- Parehong stylesheet para consistent ang design sa buong site -->
+    <link rel="stylesheet" href="../static/style.css">
+</head>
+<body>
+    <main class="login-card">
+        <!-- Parehong hierarchy at style ng greeting sa labas ng card -->
+        <h1 class="welcome-title">Get started!</h1>
+
+        <!-- Parehong form card classes para pantay ang layout sa login -->
+        <form action="/signup" method="POST" class="login-form">
+            <h2 class="form-title">Create an account</h2>
+
+            <div class="form-group">
+                <label for="signup-fullname">Full name</label>
+                <input
+                    type="text"
+                    id="signup-fullname"
+                    name="fullname"
+                    placeholder="Enter your full name"
+                    required
+                    autocomplete="name"
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="signup-username">Username</label>
+                <input
+                    type="text"
+                    id="signup-username"
+                    name="username"
+                    placeholder="Choose a username"
+                    required
+                    autocomplete="username"
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="signup-email">Email</label>
+                <!-- Native browser email validation + malinaw na format example -->
+                <input
+                    type="email"
+                    id="signup-email"
+                    name="email"
+                    inputmode="email"
+                    placeholder="name@example.com"
+                    required
+                    autocomplete="email"
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="signup-password">Password</label>
+                <input
+                    type="password"
+                    id="signup-password"
+                    name="password"
+                    minlength="8"
+                    placeholder="At least 8 characters"
+                    required
+                    autocomplete="new-password"
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="signup-confirm-password">Confirm password</label>
+                <input
+                    type="password"
+                    id="signup-confirm-password"
+                    name="confirm_password"
+                    minlength="8"
+                    placeholder="Re-enter your password"
+                    required
+                    autocomplete="new-password"
+                >
+            </div>
+
+            <button type="submit" class="submit-button">Sign up</button>
+
+            <a href="index.html" class="forgot-password">Already have an account? Log in</a>
+        </form>
+    </main>
+</body>
+</html>
